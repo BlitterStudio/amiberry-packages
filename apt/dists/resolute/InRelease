@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Amiberry
+Label: Amiberry
+Suite: stable
+Codename: resolute
+Date: Fri, 18 Dec 2026 21:50:59 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Amiberry APT repository (Ubuntu 26.04 Resolute)
+MD5Sum:
+ 90ae76cd60c355eab1104b6ca30d2cc4 1824 main/binary-amd64/Packages
+ 1bfc82660faa486f064f0495abc26829 927 main/binary-amd64/Packages.gz
+ 4f26471a4cdc28bf3052237556a00682 146 main/binary-amd64/Release
+ c67280e0b6888dd773fc33bd79c6a97f 1824 main/binary-arm64/Packages
+ c3fbe633b56ed335bb6fa0c5c1fb2513 926 main/binary-arm64/Packages.gz
+ 45d4f929d9c034a6fec341180742d483 146 main/binary-arm64/Release
+SHA1:
+ ebea6386f752d074831d148a2a11e10555501532 1824 main/binary-amd64/Packages
+ 4cc96062dcf3968ddcc7524f7897038d2e838266 927 main/binary-amd64/Packages.gz
+ aa57970bec6ed5f020b7deffa316e6bacea9f3dc 146 main/binary-amd64/Release
+ f068c97defcdb37a26074f38a4dc42b8f6bd0868 1824 main/binary-arm64/Packages
+ c2056a1d8f80eba76128da81074a531fe4a85b4b 926 main/binary-arm64/Packages.gz
+ 218093cbb1da60ff235341a2ba68393af342bbbc 146 main/binary-arm64/Release
+SHA256:
+ bb6b2860518f7c32a35edcd7df99c8acf997968074ebc5e81db3f85b4c98c87b 1824 main/binary-amd64/Packages
+ fedf3bffc87f5374a6df8f85aae5ce69895c61646e5240841568aa815982bfe2 927 main/binary-amd64/Packages.gz
+ 956a03c1813a2b3adc85c1cc7047596a987bef0e6e8c89ed9a30a5c39620c4be 146 main/binary-amd64/Release
+ 507dd2f56703745a313f979cf4a68d574e6b885c7196da03278235049826cbc2 1824 main/binary-arm64/Packages
+ cf7d93890595414ef78434dfadd7f569c5dd8ef8790a8a4a76b521f780b99325 926 main/binary-arm64/Packages.gz
+ 51c8f8b78b23415cd3d3370f4651e88704d3de48212c6ec738d71f91c240214a 146 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEJ0FjRofeLy2NaDkVJxbP5zDayogFAmslqsQACgkQJxbP5zDa
+yog2Jg//SulGMcnhe6oNVVmtRgx0E6980t7oBft7lDjTaUTb4VdkZzz+XUvUpf/9
+AgdJhd38IpvE/OBl8XBKht+ANmpTx1p8o8CCqwaFrykrPtoADUOUXQ4fHJd/Wd/Z
+Z5EPZvFxKKlC8rZNIAU8LhdlXfnNqYjXqsd+U5LHedOXVynBoPJk9OrJ2xY0bfbi
+ouTn88F7Zn/R1/Bu7WGW7mUrSxSPV9QRg5egTXTdLoYqSAxHA9x1Zwu3woJ/VZuX
+lxh5129TfMwRPgPJwv0jV9k7GYHfIr3OgerSVDixL67zN2duk9LVpg7GjkZAB/Ns
+6EbzO5/POdea5iQcopXPR0MWk3rK8dKm2X6eGrnY1gpcATV4l9cZvIz6P/BO+oSH
+Dcy5VjWPhsWNaic5NIMsitsXpM+L1fV5AvXRm8sEf8YKRl+xqcRTLdT6FRczkigH
+vMVc356T572k11/4EqC0EXDrRMq+akaFrG+1UB5X36Uo+AAGdXSomgJwAn0QxbxF
+jDKl89WnPPfaaOM6eDf3IDtfMC5b1zglujR8svqtlBpNa6IlDdCTWkUaD4JSGVco
+uIXJXahnepzsaF3XYdnR4GSz3bK8yrpbKNCT8sRmGeGJsoY7WvAhRBhf6+InNRi6
+5n/RPyQd2xDfuC3nxYKa9kNWVcDce16gdghCXJj835i4I/yAlwk=
+=qc/S
+-----END PGP SIGNATURE-----

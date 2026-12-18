@@ -1,0 +1,29 @@
+Origin: Amiberry
+Label: Amiberry
+Suite: stable
+Codename: bookworm
+Date: Fri, 18 Dec 2026 21:50:58 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Amiberry APT repository (Debian 12 Bookworm)
+MD5Sum:
+ 0ddc1d994df906f6181043d72ab2a844 1707 main/binary-amd64/Packages
+ c7fcf508f44ee46f0fcc7ca404418dfc 897 main/binary-amd64/Packages.gz
+ ef1e59185427adad180cecd9d4eda15b 143 main/binary-amd64/Release
+ 24ec91e0a822c8375825f71ede527407 1707 main/binary-arm64/Packages
+ a85b8d009437992329d08a6d762569d5 896 main/binary-arm64/Packages.gz
+ a538c1fef2c9eced20ae591065819e14 143 main/binary-arm64/Release
+SHA1:
+ 96cdf846bb9cf59c1605451f360357b8b2e6be87 1707 main/binary-amd64/Packages
+ 978c449392b9fe838e148ed701b17b1f1dace83d 897 main/binary-amd64/Packages.gz
+ 59d521d7f6362245d02319757222c6501032d5c4 143 main/binary-amd64/Release
+ ce933ba60a955b5e4ba65e8b5449e1dd794b8418 1707 main/binary-arm64/Packages
+ 8bdbd4427da0b14264e97425801b46a822edeb3a 896 main/binary-arm64/Packages.gz
+ b5a4d7bb482f90975892689fafdb61c728a3cea7 143 main/binary-arm64/Release
+SHA256:
+ b88ea367d0de05a55b390de3399535383cf3338fd1a6a78ccc5d2dde65069f4b 1707 main/binary-amd64/Packages
+ 753e77bc1859e6bdc33e2473a4dfd9e989f8c832be4e65099eb8828b36cf3d99 897 main/binary-amd64/Packages.gz
+ f30d0279586e2958a61f5a431b9d1434107e725ee33227a9a664589f5b681e08 143 main/binary-amd64/Release
+ 865904e67c031689fb941e13e25e79d78d782c39703f3f7c9e288b62c1427701 1707 main/binary-arm64/Packages
+ 3680e1f1d1baf7672f4726ca31e6359373a36d26b793df26fd7a0fe376ec5e38 896 main/binary-arm64/Packages.gz
+ f041de08540ab74be956d22dd55d04aae28d15cbea81b79a09b060201ab08307 143 main/binary-arm64/Release

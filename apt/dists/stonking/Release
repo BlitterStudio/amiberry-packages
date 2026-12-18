@@ -1,0 +1,29 @@
+Origin: Amiberry
+Label: Amiberry
+Suite: stable
+Codename: stonking
+Date: Fri, 18 Dec 2026 21:51:00 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Amiberry APT repository (Ubuntu 26.10 Stonking)
+MD5Sum:
+ 30c5c643b51efa2de44b83f0e107646b 1821 main/binary-amd64/Packages
+ f7e1e37b5fb267e747a25599d4151c11 923 main/binary-amd64/Packages.gz
+ 78358a3b6f785cf28932d68496d0fe4c 146 main/binary-amd64/Release
+ 4246d2bf8d101c5a6160a652e9fa892e 1821 main/binary-arm64/Packages
+ da05708af5a7b9c345bcfaec047f309c 926 main/binary-arm64/Packages.gz
+ 722aeebbb8b66a61b6248f2bb0bc234c 146 main/binary-arm64/Release
+SHA1:
+ 8a32e8b4259b0ee06eb10a84ec5a0f53d254a762 1821 main/binary-amd64/Packages
+ 04e7a8fe2b5b031d61f1b02db0ac0b75e35686ec 923 main/binary-amd64/Packages.gz
+ 546928a1686eee4c5c5002e6c8c8c1c1ba299563 146 main/binary-amd64/Release
+ a156855b8f6e0e33ceb199b4c857576a498f0016 1821 main/binary-arm64/Packages
+ 1d2c3d8a575b8efb1697b3746221909108a98ff9 926 main/binary-arm64/Packages.gz
+ db57b2d5f4518b5fa5a95bb9c51c2383177a4039 146 main/binary-arm64/Release
+SHA256:
+ 6ad12c128db8c8db5b39fd08cac3719002437379d46559acb52db4288311f796 1821 main/binary-amd64/Packages
+ a0da97e1c2d753b27dbee4ed402259dec5a3cb6c9f76b4f41a14d77e7c61bc95 923 main/binary-amd64/Packages.gz
+ dadb9e526b6906bedf65084bbfa21502f6c80ba3d1926e40529a44670ad69cdd 146 main/binary-amd64/Release
+ d8d0e22dd6d91f86096c2bd64e236c39ef2b50e988008bdc7a5be0db3039faea 1821 main/binary-arm64/Packages
+ 5a4f414be697d3af0ce10f7e62f578bd87ce6d550cd6b0a131af57bb92dbc018 926 main/binary-arm64/Packages.gz
+ d8b656f8b38d8f2db274414b5590a56daa30d3d0d322ac5ac4b76c10ea4d2324 146 main/binary-arm64/Release

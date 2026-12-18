@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Amiberry
+Label: Amiberry
+Suite: stable
+Codename: noble
+Date: Fri, 18 Dec 2026 21:50:58 UTC
+Architectures: amd64 arm64
+Components: main
+Description: Amiberry APT repository (Ubuntu 24.04 Noble)
+MD5Sum:
+ 90c7a0c6e5d2b345ef7db00566f1324b 1720 main/binary-amd64/Packages
+ 99e11ce8ac2017ac21a25ca78c5fffc5 894 main/binary-amd64/Packages.gz
+ 43a2ccb27679a3492f02fa531563a359 143 main/binary-amd64/Release
+ d41d8cd98f00b204e9800998ecf8427e 0 main/binary-arm64/Packages
+ 7029066c27ac6f5ef18d660d5741979a 20 main/binary-arm64/Packages.gz
+ 574e2a1dabbdbcaf907089518d5d6788 143 main/binary-arm64/Release
+SHA1:
+ b7bcf10657e7d347f15cbcbd63e9f35452b6d9ab 1720 main/binary-amd64/Packages
+ 8c7c17bee961d476c797c55539876d0f6a3a7f0c 894 main/binary-amd64/Packages.gz
+ 69f8197689712369210ef2ea67791ce46632aeb5 143 main/binary-amd64/Release
+ da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-arm64/Packages
+ 46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-arm64/Packages.gz
+ 5b3b55085517d2f979d4c59cdcfc813baa5352e9 143 main/binary-arm64/Release
+SHA256:
+ 636b04502d5406def47c645b0056023c3f7560af7a8951e1611de8b7bf914a52 1720 main/binary-amd64/Packages
+ d1ef7e89122632b50b6dc87c4b58b47b6192dccb486a50df73b97ee68f7bd4d7 894 main/binary-amd64/Packages.gz
+ bccb5c877050ef68eeddb671773d4ea1166f0ee683ed7ec987a75da7d3b7f8c2 143 main/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-arm64/Packages
+ 59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-arm64/Packages.gz
+ cf8e5a08e1a46350cc5b795ae5ddc9f01deb5f964a9427f5de0e9bb7ff59279c 143 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEJ0FjRofeLy2NaDkVJxbP5zDayogFAmslqsIACgkQJxbP5zDa
+yojMPw//fXAk/MSc+2rQyw0Lbitvgoaitu+fm+m1EZfu8qIOI+EiAFYA0jFZ/baM
+HfYZcgmKekYUYkoQ/NO5EWMyph5OQJxpfQ6eAcMF8ByKUedwlRyPiwRtBEKt0put
+5wOr28y7OOzSilSG4Jsz2zgTWoLDwWaVrcQ0UXvQXUGG/qnAT4fnxG4k7+OgB3ty
+YM8qxbIp7fuVoP+Tqi2RyM0q0ZJAK1VCkFOnOxK3KR513GKYwsOD5e++AssL03wb
+GrFOo9Ods6NmaYKqHaT9m57/X30sDs39qKBg9cobGzb4iEHkfHG1oP8xHNmMjD29
+/g9fmtIMV/KIXXxCH6x3tdSakJzDXXG3Wo/YOqxqMrq6Q701Wvfq97B9SVUFc/tY
+oHPgWZzMxe7HzCrxGXuZklimllZKJO8xyBMnoUOXMR1CqPuNVMDgku9wDM0oz9HK
+kx9snT828XjuB82cCyeK70oSDee1Qs7HOppx5eTZYPaft4E6jXPZieY3Ose9ez/i
+eYyh7ckU4CwTgOWBEzo0mvh85hzvmGhDNd69/XHNkmbL9yZk24iMtgqTAfMbJtwM
+9uNVZ9Kx4LUvF/Wb2OhFxEqwHlEdb8qMi9Y/9rzxuqYBOoIsFxpCOSvsnXDxYU9/
+z4HTe8q70l0RXhGDoqDlqVQS52JhQrtbqCEa1fPaY65GB9ui8pM=
+=vobQ
+-----END PGP SIGNATURE-----
